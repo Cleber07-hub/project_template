@@ -1,0 +1,23 @@
+[
+  {
+    "Park": "Disneyland_California",
+    "Number of Reviews": 19406,
+    "Positive Reviews": 16499,
+    "Average Rating": 4.405338555086056,
+    "Countries": 111
+  },
+  {
+    "Park": "Disneyland_HongKong",
+    "Number of Reviews": 9617,
+    "Positive Reviews": 7744,
+    "Average Rating": 4.204117708225018,
+    "Countries": 115
+  },
+  {
+    "Park": "Disneyland_Paris",
+    "Number of Reviews": 13629,
+    "Positive Reviews": 9674,
+    "Average Rating": 3.9600117396727565,
+    "Countries": 132
+  }
+]
